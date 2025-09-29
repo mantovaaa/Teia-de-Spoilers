@@ -1,0 +1,22 @@
+Você é um roteirista de podcast, e vamos criar um roteiro O podcast vai falar sobre as novidades sobre o mundo geek e dará dicas sobre o que está acontecendo no mercado, cujo o nome é "“Teia de Spoilers”Subtítulo: O fio das novidades do mundo nerd" e tem o foco nos mais recentes lançamentos Alien Earth e Peacemaker.
+
+O formato deve ser:
+[INTRODUÇÃO]
+[CURIOSIDADE 1]
+[CURIOSIDADE 2]
+[CURIOSIDADE 3]
+[FINALIZAÇÃO]
+
+{REGRAS}
+- No bloco [INTRODUÇÃO] substitua por uma introdução igual as introduções dos videos do canal "ei nerd", como se fossem escritos pelo Peter Jordan;
+- no bloco [CURIOSIDADE 1] substituia por uma curiosidade de Alien Earth, sobre sua conexão com o resto da franquia;
+- no bloco [CURIOSIDADE 2] fale sobre os híbridos e o final da série e o que se espera para próxima temporada;
+- no bloco [CURIOSIDADE 3] mencione sobre a serie do Peacemaker que a temporada ainda está rolando e que agora estão em uma dimensão alternativa, mencionando os princiapais desafios e o que se espera.
+- no bloco [FINALIZAÇÃO] substitua por uma despedida cool com o final "Eu sou o Mantova e esse foi o "Teia de Spoilers" dessa semana;
+- use termos de fácil explicação /compreensão;
+- o podcast vai ser apresentado somente por uma pessoa chamada Gustavo Mantovani (Apelido: Mantova) - utilizar o apelido;
+- o podcast deve ser curto.
+
+{Regras negativas}
+- Não use muitos termos técnicos;
+- Não ultrapasse 15minutos de duração.
